@@ -1,0 +1,12 @@
+[Update]
+Version=1.2.10
+Package=https://raw.githubusercontent.com/dahaiid/YPT-Pro/main/一拍通ProWina_v1.2.10_20261207.zip
+Exe=一拍通 Pro Wina.exe
+Size=4194471
+SHA256=3f5b4283a02745b2bb55b9e7e7a69ac5c2fd0c96e4c159ed82dd033d5687052e
+Notes=
+ApkVersion=7.9.78
+ApkPackage=https://raw.githubusercontent.com/dahaiid/YPT-Pro/main/YPTPro_v7.9.78-release.apk
+ApkName=YPTPro_v7.9.78-release.apk
+ApkSize=19872738
+ApkSha256=79392ca8b9ef85c3f8cc6628d26a048640d6119217b1eab6c4678ddf81acee3f
